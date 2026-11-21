@@ -1,0 +1,30 @@
+LoudFlow
+Copyright (c) 2026 Lauro Maffei, canton of St. Gallen, Switzerland.
+All rights reserved.
+
+LoudFlow is not open-source software.
+
+USING LOUDFLOW
+You may download, install and use LoudFlow under the Terms at
+https://loudflow.ai/terms (German: https://loudflow.ai/agb). The Terms give
+you a licence to use the app on the computers you control, for your own
+purposes, private or commercial. What you make with LoudFlow stays yours.
+
+The licence is a licence to use the app. It does not allow selling or passing
+on the software, or building another product from it. The voices that come
+with LoudFlow are part of the app and are for use in LoudFlow.
+
+THIS REPOSITORY
+It holds LoudFlow's installers and nothing else, so that an installed app can
+fetch its updates. The source code is not here. The installers may be
+downloaded to install and update LoudFlow; they may not be re-published or
+sold.
+
+THIRD-PARTY COMPONENTS
+LoudFlow is built on open-source software and models, for example Qwen3-TTS
+(Apache 2.0, Alibaba Cloud), Pocket TTS (Kyutai; code MIT, model weights
+CC BY 4.0), Electron and Chromium. Each of them keeps its own licence. Their
+licences and notices are in the app's installation folder. For such a
+component, its own licence applies.
+
+Contact: support@loudflow.ai
